@@ -2,9 +2,9 @@
 
 # Yasser Zamzami
 
-**Développeur full-stack · Étudiant en Master Data & Intelligence Artificielle (SUPINFO)**
+**Développeur full-stack · Étudiant en Master Data & Intelligence Artificielle**
 
-📍 Caen, Normandie · 🔎 En recherche d'alternance (24 mois)
+📍 Caen, Normandie
 
 <a href="https://yasser-zamzami.github.io"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/yasser-zamzami-4632192b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -74,12 +74,3 @@ Actuellement développeur web chez **Wawacom**, où je réalise des sites WordPr
 | [**food-express**](https://github.com/Yasser-Zamzami/food-express) | API REST de commande de repas : authentification JWT, gestion des restaurants et menus, contrôle d'accès par rôle | Node.js, Express, MongoDB |
 | [**Gestionnaire d'emploi du temps**](https://github.com/Yasser-Zamzami/Gestionnaire-d-emploie-du-temps) | Application de bureau de création d'emplois du temps (formateurs, groupes, salles) avec export PDF | Python, SQLite |
 | [**SUPINFO-BDE**](https://github.com/Yasser-Zamzami/SUPINFO-BDE) | Site du bureau des étudiants de SUPINFO | React, TypeScript, Tailwind CSS |
-
----
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yasser-Zamzami&show_icons=true&hide_border=true&hide_rank=true&theme=github_dark" alt="Statistiques GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasser-Zamzami&layout=compact&hide_border=true&theme=github_dark" alt="Langages principaux">
-
-</div>
