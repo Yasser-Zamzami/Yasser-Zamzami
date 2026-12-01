@@ -18,7 +18,7 @@
 
 Développeur full-stack en Master Data & IA à SUPINFO Caen. Je conçois des applications web de bout en bout, de l'API au front, et je m'intéresse de près à l'infrastructure (Kubernetes, GitOps, virtualisation) et aux algorithmes d'IA.
 
-Actuellement développeur web chez **Wawacom**, où je réalise des sites WordPress en production et fais évoluer un back-office interne de suivi de dossiers clients.
+Actuellement webmaster chez **Wawacom**, où je réalise des sites WordPress en production et fais évoluer un back-office interne de suivi de dossiers clients.
 
 ---
 
